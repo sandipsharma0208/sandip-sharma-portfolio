@@ -117,12 +117,12 @@ export function AboutSection() {
         <div className="about-grid grid grid-cols-1 items-start gap-8 lg:grid-cols-2 lg:gap-16">
           <SectionReveal>
             <p className="about-copy">
-              I&apos;m a passionate frontend developer with{" "}
-              <strong>2+ years of experience</strong> building scalable web and
-              mobile applications. I specialize in React.js, React Native,
-              JavaScript and TypeScript, with hands-on experience developing
-              enterprise applications, banking platforms and InsurTech
-              solutions.
+              I&apos;m a results-driven <strong>React and React Native
+              developer</strong> with 2+ years of experience building
+              high-performance, cross-platform mobile and web applications.
+              I translate complex business requirements into scalable,
+              user-friendly solutions, with a strong track record delivering
+              enterprise banking and InsurTech products.
             </p>
             <div className="about-note">
               <Sparkles size={17} aria-hidden="true" />

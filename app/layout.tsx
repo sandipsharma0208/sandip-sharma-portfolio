@@ -12,7 +12,7 @@ const caveat = Caveat({ variable: "--font-script", subsets: ["latin"], weight: "
 export const metadata: Metadata = {
   metadataBase: getSiteUrl(),
   title: { default: "Sandip Sharma | React & React Native Developer", template: "%s | Sandip Sharma" },
-  description: "Sandip Sharma is a React and React Native developer in Mumbai, building thoughtful web and mobile products with 2+ years of professional experience.",
+  description: "Sandip Sharma is a React and React Native developer in Mumbai with 2+ years of experience building high-performance web and mobile applications.",
   applicationName: "Sandip Sharma Portfolio",
   openGraph: {
     type: "website",
